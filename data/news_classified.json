@@ -84,182 +84,182 @@
     "category": "algo_mas"
   },
   {
-    "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-    "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-    "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-    "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-    "url": "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
+    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
     "source": "hackernews",
     "category": "ia"
   },
   {
-    "title": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
-    "url": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
     "source": "hackernews",
     "category": "ia"
   },
   {
-    "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
-    "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-    "source": "hackernews",
-    "category": "ciberataques"
-  },
-  {
-    "title": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
-    "url": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-    "source": "hackernews",
-    "category": "ciberataques"
-  },
-  {
-    "title": "Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth",
-    "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
     "source": "hackernews",
     "category": "ia"
   },
   {
-    "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-    "url": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "source": "hackernews",
+    "category": "ciberataques"
+  },
+  {
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "source": "hackernews",
+    "category": "ciberataques"
+  },
+  {
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "source": "hackernews",
+    "category": "ciberataques"
+  },
+  {
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
     "source": "hackernews",
     "category": "vulnerabilidades"
   },
   {
-    "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-    "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-    "source": "hackernews",
-    "category": "ciberataques"
-  },
-  {
-    "title": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
-    "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-    "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
     "source": "hackernews",
     "category": "vulnerabilidades"
   },
   {
-    "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-    "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
     "source": "hackernews",
     "category": "ciberataques"
   },
   {
-    "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
-    "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-    "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-    "source": "hackernews",
-    "category": "ciberataques"
-  },
-  {
-    "title": "Researchers Claim Two RCE Exploits That Bypass Telegram\u2019s New Android Defenses",
-    "url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
     "source": "hackernews",
     "category": "ia"
   },
   {
-    "title": "Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission",
-    "url": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-    "url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-    "source": "hackernews",
-    "category": "vulnerabilidades"
-  },
-  {
-    "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
-    "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-    "source": "hackernews",
-    "category": "ciberataques"
-  },
-  {
-    "title": "\u26a1 Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
-    "url": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-    "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "When an AI Agent Goes Wrong, Can You Stop It?",
-    "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-    "url": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "Download the 2026 AI Security Operations Report: Where AI Delivers Real SOC Value",
-    "url": "https://thehackernews.uk/ai-threat-trends",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "Which Vulnerabilities Should You Fix First? Get Gartner\u2019s 4-Factor Prioritization Research",
-    "url": "https://thehackernews.uk/security-ai-trends",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Build Practical Skills in Threat Hunting, Incident Response, and Malware Analysis at SANS CDI 2026",
-    "url": "https://thehackernews.uk/training-security-initiative",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "source": "hackernews",
+    "category": "algo_mas"
+  },
+  {
+    "title": "Register for 40 Hands-On Cybersecurity Courses at SANS Cyber Defense Initiative 2026",
+    "url": "https://thehackernews.uk/sans-cdi-2026",
+    "source": "hackernews",
+    "category": "algo_mas"
+  },
+  {
+    "title": "Scale SOC Investigations With ANY.RUN\u2019s Interactive Sandbox and Threat Intelligence",
+    "url": "https://thehackernews.uk/threat-report-2026",
+    "source": "hackernews",
+    "category": "algo_mas"
+  },
+  {
+    "title": "Download the CISO's Guide to Mitigating Exposure Risk Before Permanent Remediation",
+    "url": "https://thehackernews.uk/ciso-exposure-close",
+    "source": "hackernews",
+    "category": "algo_mas"
+  },
+  {
+    "title": "[Webinar] Learn How AI-Driven Attacks Are Shrinking SOC Detection and Response Windows",
+    "url": "https://thehackernews.uk/december-soc-research",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Detect Living-Off-the-Land Attacks\nLearn Which Built-In Windows Tool Activities May Signal a Cyberattack\nLearn how to detect attackers abusing trusted IT tools, distinguish malicious behavior from legitimate activity, and prioritize alerts that signal real threats.\nRegister",
+    "url": "https://thehacker.news/abusing-trusted-tools?source=below",
     "source": "hackernews",
     "category": "ciberataques"
   },
   {
-    "title": "See How Token Security Identifies AI Agents and Prioritizes Identity Risks\u2014Book a Demo",
-    "url": "https://thehackernews.uk/ai-cyber-defense",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "GitHub Actions Security\nYour GitHub Actions May Still Be Vulnerable, Even With SHA Pinning\nDiscover why SHA pinning alone isn't enough and learn how to close hidden security gaps in your GitHub Actions pipelines.\nRegister",
-    "url": "https://thehacker.news/github-actions-security?source=below",
-    "source": "hackernews",
-    "category": "algo_mas"
-  },
-  {
-    "title": "AI-Driven Social Engineering\n6,000 Social Engineering Attacks Reveal How Hackers Exploit MFA Gaps\nLearn what 6,000 real-world attacks reveal about MFA weaknesses and how to stop AI-driven phishing and account takeovers.\nRegister",
-    "url": "https://thehacker.news/ai-driven-social-engineering?source=below",
+    "title": "Securing AI Agents\nGet a Practical Checklist for Securing AI Agents, Skills, and MCP Connections\nLearn how to identify AI agent security risks, assess permissions, and secure agent skills and MCP connections with a practical checklist.\nRegister",
+    "url": "https://thehacker.news/securing-the-agents?source=below",
     "source": "hackernews",
     "category": "ia"
   },
@@ -270,40 +270,40 @@
     "category": "ia"
   },
   {
-    "title": "Governance Sets the Ceiling on Your AI Security ProgramSee the five moves that raise a Stage 2 Govern score to a defensible Stage 3.",
-    "url": "https://thehackernews.uk/2026-ai-field",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "AI Agent Security Vendor Comparison Guide See how AI agent security vendors differ in where they enforce control\u2014and why it matters.",
-    "url": "https://thehackernews.uk/vendor-comparison",
-    "source": "hackernews",
-    "category": "ia"
-  },
-  {
-    "title": "Why Credential Incidents Rarely Look Like \"Security Emergencies\"\n\n\ue802November 30, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/11/why-credential-incidents-rarely-look.html",
+    "title": "Earn a Master's in Cybersecurity Risk ManagementLead the future of cybersecurity risk management with an online Master's from Georgetown.",
+    "url": "https://thehackernews.uk/risk-management-help",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Web 4.0: The Next Browser will Be a Messenger\n\n\ue802November 30, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/11/web-40-next-browser-will-be-messenger.html",
-    "source": "hackernews",
-    "category": "algo_mas"
-  },
-  {
-    "title": "The Important Questions You Should be Asking Your Pentesters\n\n\ue802November 23, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/11/the-important-questions-you-should-be.html",
-    "source": "hackernews",
-    "category": "algo_mas"
-  },
-  {
-    "title": "AI Coding Agents Are Getting Malicious Results From Web Search Indexes, WebSec Benchmark Finds\n\n\ue802November 23, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/11/ai-coding-agents-are-getting-malicious.html",
+    "title": "The Proactive Security Summit: Proving Security in the Era of AILearn how to move from exposure to evidence and show whether remediation made a difference.",
+    "url": "https://thehackernews.uk/proactive-security-summit",
     "source": "hackernews",
     "category": "ia"
+  },
+  {
+    "title": "Exploits Move at AI Speed, So Why Do Pentest Retests Still Wait on a Calendar?\n\n\ue802December 7, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/exploits-move-at-ai-speed-so-why-do.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal\n\n\ue802December 7, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/when-trusted-tools-become-attacker.html",
+    "source": "hackernews",
+    "category": "ciberataques"
+  },
+  {
+    "title": "Robots Are Reading Your Email. Hackers Appreciate the Help.\n\n\ue802December 1, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/robots-are-reading-your-emailhackers.html",
+    "source": "hackernews",
+    "category": "ia"
+  },
+  {
+    "title": "Half of Enterprises Say New Dependencies Can Reach Production Unreviewed. Run This Three-Question Test.\n\n\ue802December 1, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/half-of-enterprises-say-new.html",
+    "source": "hackernews",
+    "category": "algo_mas"
   },
   {
     "title": "Understand Where You Are on the CTI Maturity Curve",
@@ -432,22 +432,10 @@
     "category": "ia"
   },
   {
-    "title": "Cybersecurity Daily Digest - June 09, 2026\n      \n \n\n\n\n\n\n\n            Vairav Tech\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      5mo",
-    "url": "https://www.linkedin.com/pulse/cybersecurity-daily-digest-june-09-2026-vairavtechnology-ghwnc",
-    "source": "linkedin",
-    "category": "ia"
-  },
-  {
     "title": "The Far-Reaching Impacts of Cyber Attacks on Healthcare Organizations\n      \n \n\n\n\n\n\n\n            Ingenuity Group\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
     "url": "https://www.linkedin.com/pulse/far-reaching-impacts-cyber-attacks-healthcare-organizations-j3c4e",
     "source": "linkedin",
     "category": "ciberataques"
-  },
-  {
-    "title": "Why AI-powered Cybersecurity is Non-negotiable for Healthcare Leaders in 2025 \n      \n \n\n\n\n\n\n\n            Newgen Software\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
-    "url": "https://www.linkedin.com/pulse/why-ai-powered-cybersecurity-non-negotiable-healthcare-leaders-rp8lc",
-    "source": "linkedin",
-    "category": "ia"
   },
   {
     "title": "Cyberattack Paralyzes US Healthcare Facilities\n      \n \n\n\n\n\n\n\n            David Rotenberg\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      3y",
@@ -456,16 +444,34 @@
     "category": "ciberataques"
   },
   {
-    "title": "Cyber Incident Weekly Report - Week of October 14, 2024\n      \n \n\n\n\n\n\n\n            SensCy\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
-    "url": "https://www.linkedin.com/pulse/cyber-incident-weekly-report-week-october-14-2024-senscy-rmjge",
+    "title": "Cybersecurity Daily Digest - June 09, 2026\n      \n \n\n\n\n\n\n\n            Vairav Tech\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      6mo",
+    "url": "https://www.linkedin.com/pulse/cybersecurity-daily-digest-june-09-2026-vairavtechnology-ghwnc",
+    "source": "linkedin",
+    "category": "ia"
+  },
+  {
+    "title": "Why AI-powered Cybersecurity is Non-negotiable for Healthcare Leaders in 2025 \n      \n \n\n\n\n\n\n\n            Newgen Software\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
+    "url": "https://www.linkedin.com/pulse/why-ai-powered-cybersecurity-non-negotiable-healthcare-leaders-rp8lc",
+    "source": "linkedin",
+    "category": "ia"
+  },
+  {
+    "title": "What Cybersecurity Measures You Should Take for the Medical Industry\n      \n \n\n\n\n\n\n\n            G'SECURE LABS (A Gateway Group Company)\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
+    "url": "https://www.linkedin.com/pulse/what-cybersecurity-measures-you-should-take-medical-industry-gsfsf",
     "source": "linkedin",
     "category": "algo_mas"
   },
   {
-    "title": "Trinity Ransomware: The Triple Threat Looming Over the Healthcare Industry\n      \n \n\n\n\n\n\n\n            Krishnasai Hemanth\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
-    "url": "https://www.linkedin.com/pulse/trinity-ransomware-triple-threat-looming-over-healthcare-r-k-s-kw9cc",
+    "title": "Enhance Your Security Against Cybercrime In Healthcare\n      \n \n\n\n\n\n\n\n            Dhanya Thakkar\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      11y",
+    "url": "https://www.linkedin.com/pulse/enhance-your-security-against-cybercrime-healthcare-dhanya-thakkar",
     "source": "linkedin",
     "category": "ia"
+  },
+  {
+    "title": "Cyber Incident Weekly Report - Week of October 14, 2024\n      \n \n\n\n\n\n\n\n            SensCy\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
+    "url": "https://www.linkedin.com/pulse/cyber-incident-weekly-report-week-october-14-2024-senscy-rmjge",
+    "source": "linkedin",
+    "category": "algo_mas"
   },
   {
     "title": "Protecting Canadian Healthcare: The Rising Threat of Cyber Attacks\n      \n \n\n\n\n\n\n\n            Brett Gallant\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
@@ -474,16 +480,10 @@
     "category": "ciberataques"
   },
   {
-    "title": "Esse Health Discloses Major Data Breach Impacting More Than 263,000 Patients.\n      \n \n\n\n\n\n\n\n            Merqab (Formerly Genesis Platform)\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
-    "url": "https://www.linkedin.com/pulse/esse-health-discloses-major-data-breach-impacting-more-kddlc",
+    "title": "How cyberattacks are crippling healthcare infrastructure (..and what you can do about it)\n      \n \n\n\n\n\n\n\n            Chaani Srivastava\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
+    "url": "https://www.linkedin.com/pulse/how-cyberattacks-crippling-healthcare-infrastructure-what-srivastava-twz7f",
     "source": "linkedin",
-    "category": "brechas"
-  },
-  {
-    "title": "The Healthcare Crisis - When Weak Passwords Become a Matter of Life and Death\n      \n \n\n\n\n\n\n\n            David Sehyeon Baek\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
-    "url": "https://www.linkedin.com/pulse/healthcare-crisis-when-weak-passwords-become-matter-baek-80bec",
-    "source": "linkedin",
-    "category": "algo_mas"
+    "category": "ciberataques"
   },
   {
     "title": "Ransomware Attacks On Hospitals Predicted To Increase 5X By 2021\n      \n \n\n\n\n\n\n\n            Robert Herjavec\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      8y",
