@@ -24,6 +24,10 @@
     "mentions": 2
   },
   {
+    "keyword": "flaw",
+    "mentions": 2
+  },
+  {
     "keyword": "api",
     "mentions": 2
   },
@@ -32,11 +36,7 @@
     "mentions": 2
   },
   {
-    "keyword": "weekly",
-    "mentions": 1
-  },
-  {
-    "keyword": "recap",
-    "mentions": 1
+    "keyword": "risk",
+    "mentions": 2
   }
 ]

@@ -1,5 +1,5 @@
 Cyber Intelligence Brief
-Date: 2026-12-08
+Date: 2026-12-15
 
 Strategic cybersecurity signals identified this week.
 
@@ -12,17 +12,23 @@ Source: https://thehackernews.com/2026/03/weekly-recap-sd-wan-0-day-critical-cve
 Anthropic Accuses 3 Chinese Firms of Distillation Attacks
 Source: https://thehackernews.com/2026/02/anthropic-says-chinese-ai-firms-used-16.html
 
-GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps
-Source: https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+Source: https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 
-WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
-Source: https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+Source: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
 
 Thousands of Public Google Cloud API Keys Exposed with Gemini Access
 Source: https://thehackernews.com/2026/02/thousands-of-public-google-cloud-api.html
 
 Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration
 Source: https://thehackernews.com/2026/02/claude-code-flaws-allow-remote-code.html
+
+Cyber Risk Quantification - What Should be the Building Blocks?
+
+December 14, 2026
+Read ➝
+Source: https://thehackernews.com/expert-insights/2026/12/cyber-risk-quantification-what-should.html
 
 Hospitals at Risk of BeyondTrust Ransomware Hacks
 Source: https://www.databreachtoday.co.uk/hospitals-at-risk-beyondtrust-ransomware-hacks-a-30818?trk=article-ssr-frontend-pulse_little-text-block

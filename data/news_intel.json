@@ -35,15 +35,15 @@
     "signal": "general_signal"
   },
   {
-    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "source": "hackernews",
     "category": "ciberataques",
     "signal": "general_signal"
   },
   {
-    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
     "source": "hackernews",
     "category": "ciberataques",
     "signal": "general_signal"
@@ -67,6 +67,13 @@
     "url": "https://thehackernews.com/2026/02/claude-code-flaws-allow-remote-code.html",
     "source": "hackernews",
     "category": "algo_mas",
+    "signal": "general_signal"
+  },
+  {
+    "title": "Cyber Risk Quantification - What Should be the Building Blocks?\n\n\ue802December 14, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/cyber-risk-quantification-what-should.html",
+    "source": "hackernews",
+    "category": "riesgo",
     "signal": "general_signal"
   },
   {
