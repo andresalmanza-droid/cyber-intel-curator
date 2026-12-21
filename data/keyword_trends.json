@@ -20,23 +20,23 @@
     "mentions": 2
   },
   {
-    "keyword": "attacks",
+    "keyword": "attack",
     "mentions": 2
   },
   {
-    "keyword": "flaw",
+    "keyword": "targets",
+    "mentions": 2
+  },
+  {
+    "keyword": "sectors",
+    "mentions": 2
+  },
+  {
+    "keyword": "key",
     "mentions": 2
   },
   {
     "keyword": "api",
-    "mentions": 2
-  },
-  {
-    "keyword": "code",
-    "mentions": 2
-  },
-  {
-    "keyword": "risk",
     "mentions": 2
   }
 ]

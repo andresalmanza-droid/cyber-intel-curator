@@ -1,5 +1,5 @@
 Cyber Intelligence Brief
-Date: 2026-12-15
+Date: 2026-12-21
 
 Strategic cybersecurity signals identified this week.
 
@@ -12,11 +12,8 @@ Source: https://thehackernews.com/2026/03/weekly-recap-sd-wan-0-day-critical-cve
 Anthropic Accuses 3 Chinese Firms of Distillation Attacks
 Source: https://thehackernews.com/2026/02/anthropic-says-chinese-ai-firms-used-16.html
 
-Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
-Source: https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
-
-26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
-Source: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
+Source: https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
 
 Thousands of Public Google Cloud API Keys Exposed with Gemini Access
 Source: https://thehackernews.com/2026/02/thousands-of-public-google-cloud-api.html
@@ -48,6 +45,9 @@ Source: https://thehacker.news/ai-agents-attack-surface?source=recap
 
 Google Disrupts UNC2814 GRIDTIDE Campaign
 Source: https://thehackernews.com/2026/02/google-disrupts-unc2814-gridtide.html
+
+Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing
+Source: https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
 
 UAT-10027 Targets U.S. Education and Healthcare Sectors
 Source: https://thehackernews.com/2026/02/uat-10027-targets-us-education-and.html

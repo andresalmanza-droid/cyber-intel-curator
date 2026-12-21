@@ -70,128 +70,123 @@
     "source": "hackernews"
   },
   {
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
     "source": "hackernews"
   },
   {
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
     "source": "hackernews"
   },
   {
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
     "source": "hackernews"
   },
   {
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
     "source": "hackernews"
   },
   {
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
     "source": "hackernews"
   },
   {
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "source": "hackernews"
   },
   {
-    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
     "source": "hackernews"
   },
   {
-    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
     "source": "hackernews"
   },
   {
-    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "source": "hackernews"
   },
   {
-    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-    "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
     "source": "hackernews"
   },
   {
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "source": "hackernews"
   },
   {
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
     "source": "hackernews"
   },
   {
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
     "source": "hackernews"
   },
   {
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
     "source": "hackernews"
   },
   {
-    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
     "source": "hackernews"
   },
   {
-    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
     "source": "hackernews"
   },
   {
-    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
     "source": "hackernews"
   },
   {
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
     "source": "hackernews"
   },
   {
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "source": "hackernews"
   },
   {
-    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
     "source": "hackernews"
   },
   {
-    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
     "source": "hackernews"
   },
   {
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
     "source": "hackernews"
   },
   {
-    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
     "source": "hackernews"
   },
   {
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "source": "hackernews"
-  },
-  {
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
     "source": "hackernews"
   },
   {
@@ -260,8 +255,8 @@
     "source": "hackernews"
   },
   {
-    "title": "Understand Where You Are on the CTI Maturity Curve",
-    "url": "https://www.cyware.com/resources/whitepapers-ebooks-and-industry-reports/cti-maturity-assessment",
+    "title": "Discover Five Cybersecurity Predictions for the AI era in 2027.",
+    "url": "https://go.cyware.com/intel-at-ai-speed-2027-predictions",
     "source": "cyware"
   },
   {
@@ -365,48 +360,8 @@
     "source": "linkedin"
   },
   {
-    "title": "The Far-Reaching Impacts of Cyber Attacks on Healthcare Organizations\n      \n \n\n\n\n\n\n\n            Ingenuity Group\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
-    "url": "https://www.linkedin.com/pulse/far-reaching-impacts-cyber-attacks-healthcare-organizations-j3c4e",
-    "source": "linkedin"
-  },
-  {
-    "title": "Cybersecurity Daily Digest - June 09, 2026\n      \n \n\n\n\n\n\n\n            Vairav Tech\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      6mo",
-    "url": "https://www.linkedin.com/pulse/cybersecurity-daily-digest-june-09-2026-vairavtechnology-ghwnc",
-    "source": "linkedin"
-  },
-  {
-    "title": "Cyberattack Paralyzes US Healthcare Facilities\n      \n \n\n\n\n\n\n\n            David Rotenberg\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      3y",
-    "url": "https://www.linkedin.com/pulse/cyberattack-paralyzes-us-healthcare-facilities-david-rotenberg",
-    "source": "linkedin"
-  },
-  {
-    "title": "The Healthcare Crisis - When Weak Passwords Become a Matter of Life and Death\n      \n \n\n\n\n\n\n\n            David Sehyeon Baek\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
-    "url": "https://www.linkedin.com/pulse/healthcare-crisis-when-weak-passwords-become-matter-baek-80bec",
-    "source": "linkedin"
-  },
-  {
-    "title": "Protecting Canadian Healthcare: The Rising Threat of Cyber Attacks\n      \n \n\n\n\n\n\n\n            Brett Gallant\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      1y",
-    "url": "https://www.linkedin.com/pulse/copy-protecting-canadian-healthcare-rising-threat-cyber-brett-gallant-u5pze",
-    "source": "linkedin"
-  },
-  {
-    "title": "Enhance Your Security Against Cybercrime In Healthcare\n      \n \n\n\n\n\n\n\n            Dhanya Thakkar\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      11y",
-    "url": "https://www.linkedin.com/pulse/enhance-your-security-against-cybercrime-healthcare-dhanya-thakkar",
-    "source": "linkedin"
-  },
-  {
-    "title": "Cyber Incident Weekly Report - Week of October 14, 2024\n      \n \n\n\n\n\n\n\n            SensCy\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
-    "url": "https://www.linkedin.com/pulse/cyber-incident-weekly-report-week-october-14-2024-senscy-rmjge",
-    "source": "linkedin"
-  },
-  {
-    "title": "How cyberattacks are crippling healthcare infrastructure (..and what you can do about it)\n      \n \n\n\n\n\n\n\n            Chaani Srivastava\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      2y",
-    "url": "https://www.linkedin.com/pulse/how-cyberattacks-crippling-healthcare-infrastructure-what-srivastava-twz7f",
-    "source": "linkedin"
-  },
-  {
-    "title": "The Morning Everything Stopped...\n      \n \n\n\n\n\n\n\n            Ryan Sanders, MAA, MBA, MIT, CISM\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      4mo",
-    "url": "https://www.linkedin.com/pulse/morning-everything-stopped-ryan-sanders-maa-mba-mit-cism-oumhe",
+    "title": "ISMG's APAC Cybersecurity Weekly Roundup\n      \n \n\n\n\n\n\n\n            Suparna Goswami\n          \n\n            \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n\n      3y",
+    "url": "https://www.linkedin.com/pulse/ismgs-apac-cybersecurity-weekly-roundup-suparna-goswami-1c",
     "source": "linkedin"
   }
 ]
