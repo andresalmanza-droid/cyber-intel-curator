@@ -8,6 +8,10 @@
     "mentions": 3
   },
   {
+    "keyword": "critical",
+    "mentions": 2
+  },
+  {
     "keyword": "control",
     "mentions": 2
   },
@@ -33,10 +37,6 @@
   },
   {
     "keyword": "key",
-    "mentions": 2
-  },
-  {
-    "keyword": "api",
     "mentions": 2
   }
 ]

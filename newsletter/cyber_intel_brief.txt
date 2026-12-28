@@ -1,5 +1,5 @@
 Cyber Intelligence Brief
-Date: 2026-12-21
+Date: 2026-12-28
 
 Strategic cybersecurity signals identified this week.
 
@@ -20,6 +20,9 @@ Source: https://thehackernews.com/2026/02/thousands-of-public-google-cloud-api.h
 
 Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration
 Source: https://thehackernews.com/2026/02/claude-code-flaws-allow-remote-code.html
+
+46% of Critical Leaked Secrets Lack Validation Checks — Read GitGuardian's Report
+Source: https://thehackernews.uk/secrets-report
 
 Cyber Risk Quantification - What Should be the Building Blocks?
 

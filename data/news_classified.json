@@ -228,38 +228,38 @@
     "category": "ciberataques"
   },
   {
-    "title": "Register for 40 Hands-On Cybersecurity Courses at SANS Cyber Defense Initiative 2026",
-    "url": "https://thehackernews.uk/sans-cdi-2026",
+    "title": "Try Agentic Pentesting on Your Web Application Free for 30 Days",
+    "url": "https://thehackernews.uk/free-pentest-trial",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Scale SOC Investigations With ANY.RUN\u2019s Interactive Sandbox and Threat Intelligence",
-    "url": "https://thehackernews.uk/threat-report-2026",
+    "title": "Eliminate Hard-Coded Credentials in CI/CD Pipelines With Keeper Secrets Manager",
+    "url": "https://thehackernews.uk/devops-identity-protection",
     "source": "hackernews",
     "category": "algo_mas"
   },
   {
-    "title": "Download the CISO's Guide to Mitigating Exposure Risk Before Permanent Remediation",
-    "url": "https://thehackernews.uk/ciso-exposure-close",
+    "title": "46% of Critical Leaked Secrets Lack Validation Checks \u2014 Read GitGuardian's Report",
+    "url": "https://thehackernews.uk/secrets-report",
     "source": "hackernews",
-    "category": "algo_mas"
+    "category": "brechas"
   },
   {
-    "title": "[Webinar] Learn How AI-Driven Attacks Are Shrinking SOC Detection and Response Windows",
-    "url": "https://thehackernews.uk/december-soc-research",
+    "title": "Learn How to Test AI Guardrails Against Reworded Attack Prompts",
+    "url": "https://thehackernews.uk/ai-security-methodology",
     "source": "hackernews",
     "category": "ia"
   },
   {
-    "title": "Detect Living-Off-the-Land Attacks\nLearn Which Built-In Windows Tool Activities May Signal a Cyberattack\nLearn how to detect attackers abusing trusted IT tools, distinguish malicious behavior from legitimate activity, and prioritize alerts that signal real threats.\nRegister",
-    "url": "https://thehacker.news/abusing-trusted-tools?source=below",
+    "title": "Detect Living-Off-the-Land Attacks\nFuture-Proofing Enterprise Security with State-of-the-Art Inline Protection\nExplore how to prepare for quantum threats, adopt post-quantum cryptography, and maintain visibility into encrypted traffic in this webinar with Zscaler.\nRegister",
+    "url": "https://webinars.thehackernews.com/post-quantum-readiness?source=below",
     "source": "hackernews",
-    "category": "ciberataques"
+    "category": "ia"
   },
   {
     "title": "Securing AI Agents\nGet a Practical Checklist for Securing AI Agents, Skills, and MCP Connections\nLearn how to identify AI agent security risks, assess permissions, and secure agent skills and MCP connections with a practical checklist.\nRegister",
-    "url": "https://thehacker.news/securing-the-agents?source=below",
+    "url": "https://webinars.thehackernews.com/securing-the-agents?source=below",
     "source": "hackernews",
     "category": "ia"
   },
@@ -282,10 +282,16 @@
     "category": "ia"
   },
   {
-    "title": "Same Injection, Two Outcomes: What Agent Runtime Needs to See Before It Blocks\n\n\ue802December 14, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/12/same-injection-two-outcomes-what-agent.html",
+    "title": "Why SMS Codes Can't Stop AI-Driven Fraud, and the Company Replacing Them\n\n\ue802December 22, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/why-sms-codes-cant-stop-ai-driven-fraud.html",
     "source": "hackernews",
-    "category": "algo_mas"
+    "category": "ia"
+  },
+  {
+    "title": "Ransomware Groups Doubled and Attacks Tripled in 4 Years, Report Shows\n\n\ue802December 14, 2026\nRead \u279d",
+    "url": "https://thehackernews.com/expert-insights/2026/12/ransomware-groups-doubled-and-attacks.html",
+    "source": "hackernews",
+    "category": "ciberataques"
   },
   {
     "title": "Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded\n\n\ue802December 14, 2026\nRead \u279d",
@@ -298,12 +304,6 @@
     "url": "https://thehackernews.com/expert-insights/2026/12/cyber-risk-quantification-what-should.html",
     "source": "hackernews",
     "category": "riesgo"
-  },
-  {
-    "title": "When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal\n\n\ue802December 7, 2026\nRead \u279d",
-    "url": "https://thehackernews.com/expert-insights/2026/12/when-trusted-tools-become-attacker.html",
-    "source": "hackernews",
-    "category": "ciberataques"
   },
   {
     "title": "Discover Five Cybersecurity Predictions for the AI era in 2027.",
